@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expresiones regulares</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main>
+    <h1>Prueba una expresión regular</h1>
+
+    <form id="formulario" novalidate>
+      <label for="ejemplo">Elige un ejemplo</label>
+      <select id="ejemplo">
+        <option value="codigo">Código de 4 dígitos</option>
+        <option value="usuario">Nombre de usuario</option>
+        <option value="telefono">Teléfono con guion</option>
+      </select>
+
+      <label for="expresion">Expresión regular (sin / /)</label>
+      <input type="text" id="expresion" spellcheck="false">
+
+      <label for="texto">Texto para probar</label>
+      <input type="text" id="texto">
+
+      <button type="submit">Comprobar</button>
+    </form>
+    <p id="resultado" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
